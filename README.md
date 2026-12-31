@@ -2,7 +2,7 @@
 <p align="center">Keyboard lights, fans, power and a Windows cleanup for Alienware and Dell G laptops, in one small window.</p>
 
 > [!WARNING]
-> **This app is still in development and has been tested on very few devices.** So far it is officially verified only on the M15 R7. The [other laptops](#laptops) use numbers that other open projects published, and nobody has tested them with this app yet. Expect bugs, and use it at your own risk.
+> **This app is still in development and has been tested on very few devices.** So far it is only officially and fully verified on the M15 R7. The [other laptops](#laptops) use numbers that other open projects published, and haven't been extensively tested. Expect bugs, and use it at your own risk.
 
 > [!NOTE]
 > **Highly inspired by the work of [T-Troll](https://github.com/T-Troll) on [alien-tools](https://github.com/T-Troll/alien-tools)**, which also provided the light maps and packet formats of many of these keyboards. If you like this app, take a look at that project and give it a star. AlienRig Companion is a separate app, and T-Troll is not responsible for it.
