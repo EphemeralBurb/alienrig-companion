@@ -127,7 +127,9 @@ No downloads are needed. Windows already has the compiler:
 
 Made by EBurb. [MIT License](LICENSE).
 
-This app is highly inspired by the work of T-Troll on [alien-tools](https://github.com/T-Troll/alien-tools). Made with love and with Claude.
+This app is highly inspired by the work of T-Troll on [alien-tools](https://github.com/T-Troll/alien-tools). 
+
+This project is made with love and with Claude.
 
 The light maps and packet formats of the keyboards come from [T-Troll/alien-tools](https://github.com/T-Troll/alien-tools), [simoneanedda/alienware-rgb-studio](https://github.com/simoneanedda/alienware-rgb-studio) and [youmidianzi/ymcc](https://github.com/youmidianzi/ymcc). [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) documents the zone numbers of some Dell G laptops, and the fan commands come from the [Linux kernel documentation](https://docs.kernel.org/wmi/devices/alienware-wmi.html). Their notices are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
