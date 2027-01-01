@@ -1,6 +1,9 @@
 <h1 align="center">AlienRig Companion</h1>
 <p align="center">Keyboard lights, fans, power and a Windows cleanup for Alienware and Dell G laptops, in one small window.</p>
 
+DOWNLOAD THE ZIP AND EXTRACT: 
+[AlienRig Companion](https://github.com/EphemeralBurb/alienrig-companion/releases/tag/ARC_v1.0.0)
+
 > [!WARNING]
 > **This app is still in development and has been tested on very few devices.** So far it is only officially and fully verified on the M15 R7. The [other laptops](#laptops) use numbers that other open projects published, and haven't been extensively tested. Expect bugs, and use it at your own risk.
 
