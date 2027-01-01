@@ -1,7 +1,7 @@
 <h1 align="center">AlienRig Companion</h1>
 <p align="center">Keyboard lights, fans, power and a Windows cleanup for Alienware and Dell G laptops, in one small window.</p>
 
-DOWNLOAD THE ZIP AND EXTRACT: 
+### DOWNLOAD THE ZIP AND EXTRACT: 
 [AlienRig Companion](https://github.com/EphemeralBurb/alienrig-companion/releases/tag/ARC_v1.0.0)
 
 > [!WARNING]
